@@ -22,9 +22,11 @@ dev = [
   "ruff"
 ]
 tests = [
+  "factory-boy>=3.3.3",
   "pytest",
   "pytest-cov",
-  "pytest-mock"
+  "pytest-django>=4.12.0",
+  "pytest-mock",
 ]
 pre-commit = [
   "pre-commit",
@@ -33,10 +35,6 @@ pre-commit = [
 typing = [
   "mypy",
   "pyright"
-]
-test = [
-    "factory-boy>=3.3.3",
-    "pytest-django>=4.12.0",
 ]
 
 [tool.uv]

@@ -135,13 +135,11 @@ pre-commit = [
     { name = "pre-commit" },
     { name = "pre-commit-uv" },
 ]
-test = [
-    { name = "factory-boy" },
-    { name = "pytest-django" },
-]
 tests = [
+    { name = "factory-boy" },
     { name = "pytest" },
     { name = "pytest-cov" },
+    { name = "pytest-django" },
     { name = "pytest-mock" },
 ]
 typing = [
@@ -162,13 +160,11 @@ pre-commit = [
     { name = "pre-commit" },
     { name = "pre-commit-uv" },
 ]
-test = [
-    { name = "factory-boy", specifier = ">=3.3.3" },
-    { name = "pytest-django", specifier = ">=4.12.0" },
-]
 tests = [
+    { name = "factory-boy", specifier = ">=3.3.3" },
     { name = "pytest" },
     { name = "pytest-cov" },
+    { name = "pytest-django", specifier = ">=4.12.0" },
     { name = "pytest-mock" },
 ]
 typing = [

@@ -1,3 +1,4 @@
+import django
 from django.conf import settings
 
 
@@ -16,3 +17,4 @@ def pytest_configure(config):
             },
             DEFAULT_AUTO_FIELD="django.db.models.BigAutoField",
         )
+        django.setup()
